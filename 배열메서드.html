@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //map
+    //콜백함수를 통해 주어진 3개의 인자(요소값, index, 순회하는 대상 객체)를 사용하여 새로운 값(배열)을 만드는 함수
+    //array.map((element, index, array) =? 실행코드)
+    //element: 요소값
+    //index: 요소의 index
+    //array: 순회하는 대상 객체
+
+    const fruits = ["사과","바나나","포도"];
+
+    const list1 = fruits.map((fruit) => {
+        return `<li>${fruit}</li>`
+    })
+    console.log(list1);
+
+    //축약
+    const list2 = fruits.map(fruit => `<li>${fruit}</li`)
+    
+
+    //filter 
+    //해석 그대로 걸러주는 역할을 하는 함수입니다.
+    //주로 특정 조건을 만족하는 새로운 배열을 필요로 할때 사용한다
+    //array.filter((element, index, array) => 조건식)
+    let numbers = [1,2,3,4,5];
+    let result = numbers.filter(number => number > 3);
+    console.log(result);
+
+    //alt + shift + 방향키는 줄복사
+
+
+    </script>
+</body>
+</html>

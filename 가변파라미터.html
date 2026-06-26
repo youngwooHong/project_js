@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const sum = (...a) => {
+            let result = 0;  //result변수 생성 : 초기값 0
+            for(let i in a)  //a라는 배열 또는 객체를 순회하여 원소를 i변수에 할당
+            result += a[i];  //result변수에 a[i]값을 더해줍니다.
+        return result;
+        }
+
+            console.log(sum(1,2,3,4));
+
+    </script>
+
+</body>
+</html>
